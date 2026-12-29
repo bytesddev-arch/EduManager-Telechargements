@@ -18,7 +18,7 @@ L'édition fonctionne **14 jours en essai**, puis demande une **licence** (activ
 Chaque fichier a son empreinte `.sha256`. Sous Windows (PowerShell) :
 
 ```
-Get-FileHash .\EduManager-0.5.0-Setup.exe -Algorithm SHA256
+Get-FileHash .\EduManager-0.6.0-Setup.exe -Algorithm SHA256
 ```
 
 L'empreinte affichée doit être identique à celle du fichier `.sha256` correspondant.
